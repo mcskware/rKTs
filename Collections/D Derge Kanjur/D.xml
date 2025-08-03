@@ -21335,6 +21335,7 @@ phab pa</coloph>
 <item>				
 <rkts>945</rkts>				
 <ref>D359a</ref>				
+<loc><set>MW22084</set><vol>mdo sde, aH</vol><p>281b1-289a3</p><voln>76</voln><json>0961</json><psection>mdo sde</psection></loc>				
 	<loc><set>MW3CN20612</set><vol>mdo sde, aH</vol><p>281b1-289a3</p><voln>76</voln><json>3CN20675</json><psection>mdo sde</psection></loc>			
 			<loc><set>MW4CZ5369</set><vol>mdo sde, aH</vol><p>281b1-289a3</p><voln>76</voln><json>1KG9202</json><psection>mdo sde</psection></loc>
 				<loc><set>MW30532</set><vol>mdo sde, aH</vol><p>281b1-289a3</p><voln>76</voln><json>6423</json><psection>mdo sde</psection></loc>
@@ -27049,7 +27050,8 @@ phab pa</coloph>
 <item>				
 <rkts>448</rkts>				
 <ref>D448</ref>				
-				
+<loc><set>MW22084</set><vol>rgyud, ca</vol><p>286b1-295a3</p><voln>81</voln><json>0966</json><psection>rgyud</psection></loc>				
+	<loc><set>MW3CN20612</set><vol>rgyud, ca</vol><p>286b1-295a3</p><voln>81</voln><json>3CN20694</json><psection>rgyud</psection></loc>			
 			<loc><set>MW4CZ5369</set><vol>rgyud, ca</vol><p>286b1-295a3</p><voln>81</voln><json>1KG9207</json><psection>rgyud</psection></loc>
 				<loc><set>MW30532</set><vol>rgyud, ca</vol><p>286b1-295a3</p><voln>81</voln><json>6428</json><psection>rgyud</psection></loc>
 <tib>phrin las thams cad 'byung ba'i sgrol mang 'dus pa don dam pa zhes bya ba rnal 'byor ma'i rgyud kyi rgyal po</tib>				
@@ -27081,7 +27083,8 @@ phab pa</coloph>
 <item>				
 <rkts>449</rkts>				
 <ref>D449</ref>				
-				
+<loc><set>MW22084</set><vol>rgyud, ca</vol><p>295a4-309a5</p><voln>81</voln><json>0966</json><psection>rgyud</psection></loc>				
+	<loc><set>MW3CN20612</set><vol>rgyud, ca</vol><p>295a4-309a5</p><voln>81</voln><json>3CN20694</json><psection>rgyud</psection></loc>			
 			<loc><set>MW4CZ5369</set><vol>rgyud, ca</vol><p>295a4-309a5</p><voln>81</voln><json>1KG9207</json><psection>rgyud</psection></loc>
 				<loc><set>MW30532</set><vol>rgyud, ca</vol><p>295a4-309a5</p><voln>81</voln><json>6428</json><psection>rgyud</psection></loc>
 <tib>phrin las thams cad 'byung ba 'dus pa don dam pa las phyi ma'i rgyud kyi rgyal po</tib>				
@@ -29472,7 +29475,8 @@ phab pa</coloph>
 <item>				
 <rkts>478</rkts>				
 <ref>D478</ref>				
-				
+<loc><set>MW22084</set><vol>rgyud, ja</vol><p>303b1-336a3</p><voln>83</voln><json>0968</json><psection>rgyud</psection></loc>				
+	<loc><set>MW3CN20612</set><vol>rgyud, ja</vol><p>303b1-336a3</p><voln>83</voln><json>3CN20696</json><psection>rgyud</psection></loc>			
 			<loc><set>MW4CZ5369</set><vol>rgyud, ja</vol><p>303b1-336a3</p><voln>83</voln><json>1KG9209</json><psection>rgyud</psection></loc>
 				<loc><set>MW30532</set><vol>rgyud, ja</vol><p>303b1-336a3</p><voln>83</voln><json>6430</json><psection>rgyud</psection></loc>
 <tib>dpal ldan gshin rje'i gshed dmar po'i rgyud kyi rgyal po zhes bya ba</tib>				
@@ -31157,7 +31161,8 @@ phab pa</coloph>
 <item>				
 <rkts>507</rkts>				
 <ref>D508</ref>				
-				
+<loc><set>MW22084</set><vol>rgyud, na</vol><p>7b3-24b6</p><voln>88</voln><json>0973</json><psection>rgyud</psection></loc>				
+	<loc><set>MW3CN20612</set><vol>rgyud, na</vol><p>7b3-24b6</p><voln>88</voln><json>3CN20701</json><psection>rgyud</psection></loc>			
 			<loc><set>MW4CZ5369</set><vol>rgyud, na</vol><p>7b3-24b6</p><voln>88</voln><json>1KG9214</json><psection>rgyud</psection></loc>
 				<loc><set>MW30532</set><vol>rgyud, na</vol><p>7b3-24b6</p><voln>88</voln><json>6435</json><psection>rgyud</psection></loc>
 <tib>byang chub snying po'i rgyan 'bum zhes bya ba'i gzungs</tib>				
@@ -35020,6 +35025,7 @@ ye shes sdes bsgyur cing zhus te gtan la phab pa</coloph>
 <item>				
 <rkts>678</rkts>				
 <ref>D684</ref>				
+<loc><set>MW22084</set><vol>rgyud, ba</vol><p>287b1-290a5</p><voln>91</voln><json>0976</json><psection>rgyud</psection></loc>				
 	<loc><set>MW3CN20612</set><vol>rgyud, ba</vol><p>287b1-290a5</p><voln>91</voln><json>3CN20704</json><psection>rgyud</psection></loc>			
 			<loc><set>MW4CZ5369</set><vol>rgyud, ba</vol><p>287b1-290a5</p><voln>91</voln><json>1KG9217</json><psection>rgyud</psection></loc>
 				<loc><set>MW30532</set><vol>rgyud, ba</vol><p>287b1-290a5</p><voln>91</voln><json>6438</json><psection>rgyud</psection></loc>
@@ -35036,6 +35042,7 @@ ye shes sdes bsgyur cing zhus te gtan la phab pa</coloph>
 <item>				
 <rkts>679</rkts>				
 <ref>D685</ref>				
+<loc><set>MW22084</set><vol>rgyud, ba</vol><p>290a5-291a2</p><voln>91</voln><json>0976</json><psection>rgyud</psection></loc>				
 	<loc><set>MW3CN20612</set><vol>rgyud, ba</vol><p>290a5-291a2</p><voln>91</voln><json>3CN20704</json><psection>rgyud</psection></loc>			
 			<loc><set>MW4CZ5369</set><vol>rgyud, ba</vol><p>290a5-291a2</p><voln>91</voln><json>1KG9217</json><psection>rgyud</psection></loc>
 				<loc><set>MW30532</set><vol>rgyud, ba</vol><p>290a5-291a2</p><voln>91</voln><json>6438</json><psection>rgyud</psection></loc>
@@ -36728,6 +36735,7 @@ sgra bsgyur gyi lots+tsha ba 'gar shes rab 'byung gnas<rid>bdr:P8243</rid></tran
 <item>				
 <rkts>721</rkts>				
 <ref>D745</ref>				
+<loc><set>MW22084</set><vol>rgyud, tsha</vol><p>266b1-268a7</p><voln>94</voln><json>0979</json><psection>rgyud</psection></loc>				
 	<loc><set>MW3CN20612</set><vol>rgyud, tsha</vol><p>266b1-268a7</p><voln>94</voln><json>3CN20707</json><psection>rgyud</psection></loc>			
 			<loc><set>MW4CZ5369</set><vol>rgyud, tsha</vol><p>266b1-268a7</p><voln>94</voln><json>1KG9220</json><psection>rgyud</psection></loc>
 				<loc><set>MW30532</set><vol>rgyud, tsha</vol><p>266b1-268a7</p><voln>94</voln><json>6441</json><psection>rgyud</psection></loc>
