@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outline>
-Lithang Kanjur
+<name>Lithang Kanjur</name>
 
 <item>
 <rkts>1</rkts>
@@ -704,7 +704,7 @@ Lithang Kanjur
 <coltitle>'phags pa 'jam dpal rnam par rol pa zhas bya ba theg pa chen po'i mdo</coltitle>
 <translator>rgya gar gyi mkhan po su ren dra bho dhi<rid>bdr:P8228</rid></translator>
 <translator>zhu chen gyi lo ts+tsha ba ban de ye shes sde<rid>bdr:P8205</rid></translator>
-<bampo>1.<loc><set>MW4CZ7445</set><vol>mdo sde, kha</vol><voln>41</voln><json>1KG9908</json><psection>mdo sde</psection><p>247a1</p></loc></bampo>Ar+ya niSh+Tha ta na b+ha ga wad dz+nyA na bai pu l+yan sU tra rat+na a nan+ta nA ma ma hA yA na sU tra
+<bampo>1.<loc><set>MW4CZ7445</set><vol>mdo sde, kha</vol><voln>41</voln><json>1KG9908</json><psection>mdo sde</psection><p>247a1</p></loc></bampo>
 <bampo>2.<loc><set>MW4CZ7445</set><vol>mdo sde, kha</vol><voln>41</voln><json>1KG9908</json><psection>mdo sde</psection><p></p>259b4</loc></bampo>
 <note></note>
 </item>
@@ -4645,7 +4645,7 @@ Lithang Kanjur
 <coltitle>las kyi rnam par 'gyur ba</coltitle>
 <note></note>
 </item>
-Honza
+
 <item>
 <rkts>340</rkts>
 <ref>J280</ref>
@@ -9966,6 +9966,7 @@ Honza
 
 <item>
 <rkts>825</rkts>
+<ref>J749</ref>
 <loc><set>MW4CZ7445</set><vol>rgyud 'bum, wa</vol><voln>103</voln><json>1KG9970</json><psection>rgyud 'bum</psection><p>1b1-106a8</p></loc>
 <tib>de bzhin gshegs pa thams cad kyi thugs gsang ba'i ye shes don gyi snying po khro bo rdo rje'i rigs kun 'dus rig pa'i mdo rnal 'byor grub pa'i rgyud ces bya ba theg pa chen po'i mdo</tib>
 <skttrans></skttrans>
